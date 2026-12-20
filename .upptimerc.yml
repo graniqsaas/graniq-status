@@ -1,0 +1,86 @@
+{
+  "owner": "graniqsaas",
+  "repo": "graniq-status",
+  "sites": [
+    {
+      "name": "Portal de documentação",
+      "slug": "docs",
+      "url": "https://developers.graniq.com.br/",
+      "method": "HEAD",
+      "expectedStatusCodes": [
+        200
+      ],
+      "maxRedirects": 0,
+      "connectTimeout": 5,
+      "requestTimeout": 12,
+      "maxRetries": 1
+    },
+    {
+      "name": "Referência Scalar",
+      "slug": "reference",
+      "url": "https://developers.graniq.com.br/reference",
+      "method": "HEAD",
+      "expectedStatusCodes": [
+        200
+      ],
+      "maxRedirects": 0,
+      "connectTimeout": 5,
+      "requestTimeout": 12,
+      "maxRetries": 1
+    },
+    {
+      "name": "Simulador do Sandbox",
+      "slug": "sandbox",
+      "url": "https://developers.graniq.com.br/sandbox",
+      "method": "HEAD",
+      "expectedStatusCodes": [
+        200
+      ],
+      "maxRedirects": 0,
+      "connectTimeout": 5,
+      "requestTimeout": 12,
+      "maxRetries": 1
+    },
+    {
+      "name": "OpenAPI 3.1",
+      "slug": "openapi",
+      "url": "https://developers.graniq.com.br/business-api/openapi.json",
+      "method": "HEAD",
+      "expectedStatusCodes": [
+        200
+      ],
+      "maxRedirects": 0,
+      "connectTimeout": 5,
+      "requestTimeout": 12,
+      "maxRetries": 1
+    },
+    {
+      "name": "Coleção Postman",
+      "slug": "postman",
+      "url": "https://developers.graniq.com.br/business-api/postman.json",
+      "method": "HEAD",
+      "expectedStatusCodes": [
+        200
+      ],
+      "maxRedirects": 0,
+      "connectTimeout": 5,
+      "requestTimeout": 12,
+      "maxRetries": 1
+    },
+    {
+      "name": "Status do portal",
+      "slug": "status",
+      "url": "https://developers.graniq.com.br/status",
+      "method": "HEAD",
+      "expectedStatusCodes": [
+        200
+      ],
+      "maxRedirects": 0,
+      "connectTimeout": 5,
+      "requestTimeout": 12,
+      "maxRetries": 1
+    }
+  ],
+  "assignees": [],
+  "skipDeleteIssues": true
+}
